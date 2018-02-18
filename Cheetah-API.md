@@ -7,7 +7,7 @@
   * [Definition](#definition)
     * [Actions](#actions)
     * [Countries](#countries)
-    * [Bank Holidays](#bankholidays)
+    * [Bank Holidays](#bank-holidays)
     * [Holidays](#holidays)
     * [Login](#login)
     * [Profiles](#profiles)
