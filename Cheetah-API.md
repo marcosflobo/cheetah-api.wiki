@@ -261,12 +261,11 @@ The user does not have permissions to perform this action
 ### Update user
 Update an existing user
 #### Request
-`PUT /v1/users/`
+`PUT /v1/users/{id}/`
 ##### Body
 ```javascript
 {
     "user": {
-    	"id": 0,
         "login": "",
         "pw": "",
         "name": "",
@@ -313,15 +312,9 @@ The user id is not found
 ### Delete user
 Delete an existing user
 #### Request
-`DELETE /v1/users/`
+`DELETE /v1/users/{id}/`
 ##### Body
-```javascript
-{
-    "user": {
-    	"id": 0
-    }
-}
-```
+EMPTY
 #### Response OK
 ```javascript
 {
