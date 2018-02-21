@@ -100,7 +100,7 @@ Admin
 #### Request
 `GET /v1/users/extented`
 #### Response
-`
+```javascript
 {
     "users": [
         {
@@ -112,5 +112,5 @@ Admin
         },
     ]
 }
-`
+```
 ### Get user
