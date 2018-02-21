@@ -132,7 +132,7 @@ Admin
 ### Get user
 Get user information from the user id
 #### Request
-`GET /v1/user/{id}`
+`GET /v1/users/{id}`
 #### Response
 ```javascript
 {
@@ -146,7 +146,7 @@ Get user information from the user id
 }
 ```
 #### Request
-`GET /v1/user/{id}/extended/`
+`GET /v1/users/{id}/extended/`
 #### Response
 ```javascript
 {
