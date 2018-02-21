@@ -93,7 +93,24 @@ TODO
 ### Response
 TODO
 ## Users
-### Request
-TODO
-### Response
-TODO
+### List
+List users.
+### Role
+Admin
+#### Request
+`GET /v1/users/extented`
+#### Response
+`
+{
+    "users": [
+        {
+        	"id": 0,
+        	"login": "",
+        	"name": "",
+        	"profile_id": 0,
+        	"country_id": 0,
+        },
+    ]
+}
+`
+### Get user
