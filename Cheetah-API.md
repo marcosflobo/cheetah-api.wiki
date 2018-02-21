@@ -330,8 +330,7 @@ Delete an existing user
 }
 ```
 #### Response ERROR Bad Request
-The request body is wrong. Possible reasons:
-- The login cannot be duplicated
+The request body is wrong.
 ```javascript
 {
 	"response": {
