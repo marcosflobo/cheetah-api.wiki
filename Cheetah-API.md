@@ -130,3 +130,32 @@ Admin
 }
 ```
 ### Get user
+Get user information from the user id
+#### Request
+`GET /v1/user/{id}`
+#### Response
+```javascript
+{
+    "user": {
+    	"id": 0,
+        "login": "",
+        "name": "",
+        "profile_id": 0,
+        "country_id": 0
+    }
+}
+```
+#### Request
+`GET /v1/user/{id}/extended/`
+#### Response
+```javascript
+{
+    "user": {
+    	"id": 0,
+        "login": "",
+        "name": "",
+        "profile": {...},
+        "country": {...}
+    }
+}
+```
