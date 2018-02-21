@@ -17,6 +17,7 @@
     * [Stories](#stories)
     * [Teams](#teams)
     * [Users](#users)
+       * [List users](#list-users)
 <!--ts-->
 # V1
 This is Cheetah API V1 definition
@@ -119,7 +120,7 @@ TODO
 TODO
 ## Users
 ### List
-List users.
+List users
 ### Role
 Admin
 #### Request
