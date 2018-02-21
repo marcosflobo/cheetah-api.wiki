@@ -308,3 +308,45 @@ The user id is not found
 	}
 }
 ```
+### Delete user
+Delete an existing user
+#### Request
+`DELETE /v1/users/`
+##### Body
+```javascript
+{
+    "user": {
+    	"id": 0
+    }
+}
+```
+#### Response OK
+```javascript
+{
+	"response": {
+		"status": 202,
+		"message": "User deleted"
+	}
+}
+```
+#### Response ERROR Bad Request
+The request body is wrong. Possible reasons:
+- The login cannot be duplicated
+```javascript
+{
+	"response": {
+		"status": 400,
+		"message": "The request is invalid"
+	}
+}
+```
+#### Response ERROR User not found
+The user id is not found
+```javascript
+{
+	"response": {
+		"status": 404,
+		"message": "User not found"
+	}
+}
+```
