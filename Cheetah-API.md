@@ -169,6 +169,16 @@ The user does not have permissions to perform this action
     }
 }
 ```
+#### Response ERROR Forbidden
+The user does not have permissions to perform this action
+```javascript
+{
+	"response": {
+		"status": 403,
+		"message": "User get information forbidden"
+	}
+}
+```
 ### Create user
 Create a new user
 #### Request
