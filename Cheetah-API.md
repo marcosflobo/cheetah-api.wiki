@@ -170,13 +170,13 @@ Get user information from the user id
     }
 }
 ```
-#### Response ERROR Forbidden
-The user does not have permissions to perform this action
+#### Response ERROR User not found
+The user id is not found
 ```javascript
 {
 	"response": {
-		"status": 403,
-		"message": "User get information forbidden"
+		"status": 404,
+		"message": "User not found"
 	}
 }
 ```
@@ -194,13 +194,13 @@ The user does not have permissions to perform this action
     }
 }
 ```
-#### Response ERROR Forbidden
-The user does not have permissions to perform this action
+#### Response ERROR User not found
+The user id is not found
 ```javascript
 {
 	"response": {
-		"status": 403,
-		"message": "User get information forbidden"
+		"status": 404,
+		"message": "User not found"
 	}
 }
 ```
@@ -274,10 +274,10 @@ Update an existing user
 		"status": 204,
 		"message": "User updated",
 		"id": 0,
-        "login": "",
-        "name": "",
-        "profile_id": 0,
-        "country_id": 0
+		"login": "",
+		"name": "",
+		"profile_id": 0,
+		"country_id": 0
 	}
 }
 ```
