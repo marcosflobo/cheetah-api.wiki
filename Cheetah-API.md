@@ -4,6 +4,8 @@
 * [V1](#v1)
   * [Struncture](#structure)
     * [Examples](#examples)
+  * [Headers](#headers)
+  * [Common responses](#common-responses)
   * [Definition](#definition)
     * [Actions](#actions)
     * [Countries](#countries)
