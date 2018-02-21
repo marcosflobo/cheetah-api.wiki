@@ -35,6 +35,31 @@ Login
 Add user to team
 `GET /v1/team/adduser/team_id/user_id`
 
+# Headers
+TODO
+
+# Common responses
+## 401 Unauthorized
+All API calls, except POST /v1/login, can return this response
+```javascript
+{
+	"response": {
+		"status": 401,
+		"message": "Unauthorized action"
+	}
+}
+```
+## 403 Forbidden
+All API calls, except POST /v1/login, can return this response
+```javascript
+{
+	"response": {
+		"status": 401,
+		"message": "Forbidden action"
+	}
+}
+```
+
 # Definition
 ## Actions
 ### Request
