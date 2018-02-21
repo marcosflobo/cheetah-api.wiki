@@ -98,7 +98,7 @@ List users.
 ### Role
 Admin
 #### Request
-`GET /v1/users/extented`
+`GET /v1/users/`
 #### Response
 ```javascript
 {
@@ -108,8 +108,24 @@ Admin
         	"login": "",
         	"name": "",
         	"profile_id": 0,
-        	"country_id": 0,
-        },
+        	"country_id": 0
+        }
+    ]
+}
+```
+#### Request
+`GET /v1/users/extended/`
+#### Response
+```javascript
+{
+    "users": [
+        {
+        	"id": 0,
+        	"login": "",
+        	"name": "",
+        	"profile": {...},
+        	"country": {...},
+        }
     ]
 }
 ```
