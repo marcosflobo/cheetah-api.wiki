@@ -250,3 +250,55 @@ The user does not have permissions to perform this action
 	}
 }
 ```
+### Update user
+Update an existing user
+#### Request
+`PUT /v1/users/`
+##### Body
+```javascript
+{
+    "user": {
+    	"id": 0,
+        "login": "",
+        "pw": "",
+        "name": "",
+        "profile_id": 0,
+        "country_id": 0
+    }
+}
+```
+#### Response OK
+```javascript
+{
+	"response": {
+		"status": 204,
+		"message": "User updated",
+		"id": 0,
+        "login": "",
+        "name": "",
+        "profile_id": 0,
+        "country_id": 0
+	}
+}
+```
+#### Response ERROR Bad Request
+The request body is wrong. Possible reasons:
+- The login cannot be duplicated
+```javascript
+{
+	"response": {
+		"status": 400,
+		"message": "The request is invalid"
+	}
+}
+```
+#### Response ERROR User not found
+The user id is not found
+```javascript
+{
+	"response": {
+		"status": 404,
+		"message": "User not found"
+	}
+}
+```
