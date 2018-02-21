@@ -145,6 +145,16 @@ Get user information from the user id
     }
 }
 ```
+#### Response ERROR Forbidden
+The user does not have permissions to perform this action
+```javascript
+{
+	"response": {
+		"status": 403,
+		"message": "User get information forbidden"
+	}
+}
+```
 #### Request
 `GET /v1/users/{id}/extended/`
 #### Response
