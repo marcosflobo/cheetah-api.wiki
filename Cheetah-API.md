@@ -159,3 +159,49 @@ Get user information from the user id
     }
 }
 ```
+### Create user
+Create a new user
+#### Request
+`POST /v1/users/`
+##### Body
+```javascript
+{
+    "user": {
+        "login": "",
+        "pw": "",
+        "name": "",
+        "profile_id": 0,
+        "country_id": 0
+    }
+}
+```
+#### Response OK
+```javascript
+{
+	"response": {
+		"status": 201,
+		"message": "User created",
+		"id": 0
+	}
+}
+```
+#### Response ERROR Bad Request
+The request body is wrong
+```javascript
+{
+	"response": {
+		"status": 400,
+		"message": "The request is invalid"
+	}
+}
+```
+#### Response ERROR Forbidden
+The user does not have permissions to perform this action
+```javascript
+{
+	"response": {
+		"status": 403,
+		"message": "User creation forbidden"
+	}
+}
+```
