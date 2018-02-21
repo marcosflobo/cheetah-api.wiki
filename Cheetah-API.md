@@ -18,6 +18,10 @@
     * [Teams](#teams)
     * [Users](#users)
        * [List users](#list-users)
+       * [Get user](#get-user)
+       * [Create user](#create-user)
+       * [Update user](#update-user)
+       * [Delete user](#delete-user)
 <!--ts-->
 # V1
 This is Cheetah API V1 definition
